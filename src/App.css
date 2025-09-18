@@ -36,7 +36,7 @@
   border: 6px solid blue;
 }
         
-.top-left, .top-right {
+.top-sides {
   flex: 1;
   background-color: #fce0c5;
   border: 6px solid #f78072;
@@ -46,7 +46,7 @@
   display: flex;
   flex-direction: row;
   flex: 1;
-  padding: 5px;            
+  padding: 8px;            
   background-color: #fce0c5;
   border: 6px solid #f78072;
 }
@@ -55,6 +55,10 @@
   flex: 1;
   border: 6px solid red;
   background-color: #fac0cb;
+  padding: 10px;
+  display: flex;     
+  justify-content: center;
+  align-items: center; 
 }
         
 .middle-left {
@@ -84,20 +88,17 @@
   border: 6px solid #8b0000;
 }
 
-.bottom-left, .bottom-right {
-  flex: 1;
+.bottom-sides {
+  flex: 5;
   background-color: #d4d4f7;
   border: 6px solid #6a5acd;
 }
-
-.bottom-center {
-  display: flex;
-  flex: 1;
-  gap: 10px;
-}
         
 .bottom-center-box {
-  flex: 1;
+  flex: 3;
   background-color: #fce0c5;
   border: 6px solid #f78072;
+  display: flex;       
+  justify-content: center;
+  align-items: center; 
 }
