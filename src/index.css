@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  background-color: #2c2c2c;
+}
+
+#root {
+  display: flex;  
+  min-height: 100vh; 
+  justify-content: center;
+  align-items: center;
+}
